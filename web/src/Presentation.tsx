@@ -26,8 +26,8 @@ const slides = [
     text: 'Révélez le pari. Si ton parent a deviné ta réponse, vous gagnez un coquillage ensemble. Après les douze cartes, six coquillages suffisent pour rallumer le phare.',
   },
   {
-    title: 'Place à ton histoire',
-    text: 'Choisis trois mots qui ressemblent à ton héros. Ton parent recopie ensuite le carnet dans le formulaire pour recevoir ta première lettre.',
+    title: 'Le portrait de ton héros',
+    text: 'Pose trois cartes Traits autour de ton héros. Ton parent peut te proposer un mot. C’est toi qui choisis ceux qui te ressemblent.',
     card: 'C7',
   },
 ]

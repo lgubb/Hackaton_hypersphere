@@ -24,6 +24,7 @@ export type Question = {
   refs?: string[]
   options?: Option[]
   when?: string
+  min?: number
   max?: number
 }
 export const cards: Card[] = data.cards

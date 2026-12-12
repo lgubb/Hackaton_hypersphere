@@ -127,11 +127,13 @@ export function Rules() {
         </Step>
         <h2>Et après ?</h2>
         <p>
-          Le parent recopie le carnet dans le formulaire en ligne. La première
-          lettre arrive ensuite par email. Après chaque lecture, l’enfant montre
-          sa carte Météo. Le parent recopie les trois suites proposées sur les
-          cartes Boussole. L’enfant choisit sa suite ou propose son idée avec
-          K0.
+          <span className="paper-followup">
+            Le parent recopie le carnet dans le formulaire en ligne. La première
+            lettre arrive ensuite par email.{' '}
+          </span>
+          Après chaque lecture, l’enfant montre sa carte Météo. Le parent
+          recopie les trois suites proposées sur les cartes Boussole. L’enfant
+          choisit sa suite ou propose son idée avec K0.
         </p>
         <FormLink />
         <aside className="parent-note">
