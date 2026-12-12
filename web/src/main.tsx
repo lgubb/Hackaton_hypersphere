@@ -7,6 +7,7 @@ import '@fontsource/fraunces/latin-700.css'
 import './style.css'
 import { CardsPage, CompassLogo, Icon } from './Cards'
 import { Rules } from './Rules'
+import { Logbook } from './Logbook'
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
             {[
               ['/cartes', 'stack', 'Les cartes'],
               ['/regles', 'book', 'Règle du jeu'],
+              ['/carnet', 'notebook', 'Carnet de bord'],
             ].map(([to, icon, label]) => (
               <NavLink
                 key={to}
@@ -43,6 +45,7 @@ function App() {
           <Route path="/" element={<CardsPage />} />
           <Route path="/cartes" element={<CardsPage />} />
           <Route path="/regles" element={<Rules />} />
+          <Route path="/carnet" element={<Logbook />} />
         </Routes>
       </main>
     </BrowserRouter>
