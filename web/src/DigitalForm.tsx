@@ -1,4 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react'
+import { Link, useNavigate } from 'react-router'
+import { storyRequest } from './story-api'
 import { Icon } from './Cards'
 import { Mark } from './Art'
 import { Pilou, Star } from './Island'
@@ -16,7 +18,12 @@ import {
 import './form.css'
 
 const draftKey = 'cap-sur-l-ile:formulaire:v1'
-type Draft = { answers: Answers; step: number; confirmed: boolean }
+type Draft = {
+  answers: Answers
+  step: number
+  confirmed: boolean
+  storyId?: string
+}
 function readDraft(): Draft {
   try {
     const saved = JSON.parse(sessionStorage.getItem(draftKey) ?? 'null')
@@ -34,7 +41,10 @@ function readDraft(): Draft {
           (Array.isArray(v) && v.every((item) => typeof item === 'string')),
       )
     )
-      return { ...saved, confirmed: saved.confirmed === true }
+      return {
+        ...saved,
+        confirmed: saved.confirmed === true && !!saved.storyId,
+      }
   } catch {
     /* The example is available when browser storage is unavailable. */
   }
@@ -188,6 +198,9 @@ function Review({
 }
 
 export function DigitalForm() {
+  const navigate = useNavigate()
+  const sending = useRef(false)
+  const [busy, setBusy] = useState(false)
   const [draft, setDraft] = useState(readDraft)
   const [error, setError] = useState('')
   const [openScene, setOpenScene] = useState(0)
@@ -213,10 +226,11 @@ export function DigitalForm() {
     setDraft((d) => {
       const next = { ...d.answers, [label]: value }
       if (label !== 'Tout est correct') next['Tout est correct'] = false
-      return { ...d, answers: next, confirmed: false }
+      return { ...d, answers: next, confirmed: false, storyId: undefined }
     })
   }
-  function advance() {
+  async function advance() {
+    if (sending.current) return
     const indexes = last ? sections.map((_, i) => i) : [step]
     for (const i of indexes) {
       const problem = validateSection(i, answers)
@@ -238,8 +252,36 @@ export function DigitalForm() {
         return
       }
     }
-    if (last) setDraft((d) => ({ ...d, confirmed: true }))
-    else move(step + 1)
+    if (!last) return move(step + 1)
+    sending.current = true
+    setBusy(true)
+    setError('')
+    const storyId = draft.storyId || crypto.randomUUID()
+    const pending = { ...draft, storyId }
+    setDraft(pending)
+    try {
+      try {
+        sessionStorage.setItem(draftKey, JSON.stringify(pending))
+      } catch {
+        /* Optional draft. */
+      }
+      await storyRequest('', { id: storyId, answers })
+      const confirmedDraft = { ...pending, confirmed: true }
+      try {
+        sessionStorage.setItem(draftKey, JSON.stringify(confirmedDraft))
+      } catch {
+        /* Optional draft. */
+      }
+      setDraft(confirmedDraft)
+      navigate('/histoires/' + storyId)
+    } catch (e) {
+      setError(
+        e instanceof Error ? e.message : 'La fiche n’a pas pu être transmise.',
+      )
+    } finally {
+      sending.current = false
+      setBusy(false)
+    }
   }
   const field = (q: Question) =>
     visible(q, answers) ? (
@@ -290,7 +332,12 @@ export function DigitalForm() {
           </h2>
           {confirmed ? (
             <>
-              <p role="status">Vos réponses sont validées dans cet onglet.</p>
+              <p role="status">
+                Votre fiche est enregistrée.{' '}
+                <Link to={'/histoires/' + draft.storyId}>
+                  Ouvrir l’histoire
+                </Link>
+              </p>
               <Review answers={answers} edit={move} />
               <button
                 type="button"
@@ -364,8 +411,16 @@ export function DigitalForm() {
                       Précédent
                     </button>
                   )}
-                  <button type="submit" className="print-button">
-                    {last ? 'Valider la fiche' : 'Continuer'}
+                  <button
+                    type="submit"
+                    disabled={busy}
+                    className="print-button"
+                  >
+                    {busy
+                      ? 'Création en cours…'
+                      : last
+                        ? 'Valider la fiche'
+                        : 'Continuer'}
                     <Icon name="arrow" size={16} />
                   </button>
                 </div>

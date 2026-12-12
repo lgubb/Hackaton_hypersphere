@@ -1,11 +1,21 @@
 {
   "name": "cap-sur-l-ile",
   "private": true,
-  "workspaces": ["web"],
+  "workspaces": [
+    "web"
+  ],
   "scripts": {
     "dev": "npm run dev -w web",
     "build": "npm run build -w web",
-    "test": "npm test -w web",
-    "gen:form": "node scripts/formulaire.mjs"
+    "test": "vitest run server && npm test -w web",
+    "gen:form": "node scripts/formulaire.mjs",
+    "demo:nina": "tsx scripts/demo-lettres.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.8.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
   }
 }
