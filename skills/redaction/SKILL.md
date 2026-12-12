@@ -1,0 +1,3 @@
+# Rédaction
+Adresse la lettre au héros. Une accroche brève, puis une scène qui se lit à haute voix en famille. Vise une lettre imprimable en une ou deux pages. Chaque passage indique le lecteur (parent ou enfant), son nom ou rôle, et la phrase à dire. Le parent raconte, le héros parle ou décide. Garde des voix reconnaissables. Préfère un bruit, une découverte ou une réplique à un paragraphe explicatif. Évite les introductions génériques et les morales plaquées.
+Décris une seule scène dessinable en français, avec lieu, action, accessoires visibles et personnages présents. Pour une correction de réplique qui conserve l'action, recopie à l'identique la description de scène précédente.

@@ -1,0 +1,4 @@
+# Lecture partagée
+Lis la valeur de la carte Lecture et l'avis sur la lettre précédente. En écoute (P0), le parent peut tout lire et proposer un mot à répéter. En débutant (P1), donne au héros de très courtes répliques avec des mots fréquents. Au niveau intermédiaire (P2), propose une phrase simple par intervention. En autonome (P3), propose plusieurs phrases et laisse le héros porter davantage d'action.
+« Trop dure » réduit la part enfant, la longueur de ses phrases et la difficulté de ses mots dès la première réplique. « Parfaite » garde un effort comparable à la dernière lettre. « Trop facile » augmente progressivement une difficulté. Le parent peut conserver un vocabulaire plus riche. Le niveau du lecteur et son âge sont deux informations distinctes.
+La phrase de la carte Lecture sert uniquement à calibrer la difficulté. Invente les répliques à partir de la situation de la lettre.

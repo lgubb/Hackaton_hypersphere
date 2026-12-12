@@ -17,10 +17,15 @@ import { CardsPage, CompassLogo, Icon } from './Cards'
 import { Presentation } from './Presentation'
 import { Rules } from './Rules'
 import { Logbook } from './Logbook'
+import { Stories, StoryPage } from './Stories'
+import { Workflow } from './Workflow'
 import { DigitalForm } from './DigitalForm'
 
 function Header() {
-  const formOpen = useLocation().pathname.replace(/\/$/, '') === '/formulaire'
+  const path = useLocation().pathname
+  const gameOpen = ['/', '/cartes', '/regles', '/carnet'].includes(
+    path.replace(/\/$/, '') || '/',
+  )
   return (
     <header className="topbar screen-only">
       <div className="navwrap">
@@ -31,8 +36,8 @@ function Header() {
         <nav aria-label="Navigation principale">
           <Link
             to="/"
-            className={!formOpen ? 'active' : ''}
-            aria-current={!formOpen ? 'page' : undefined}
+            className={gameOpen ? 'active' : ''}
+            aria-current={gameOpen ? 'page' : undefined}
           >
             <Icon name="stack" size={17} />
             Le jeu
@@ -41,6 +46,8 @@ function Header() {
             <Icon name="notebook" size={17} />
             Formulaire
           </NavLink>
+          <NavLink to="/histoires">Lettres</NavLink>
+          <NavLink to="/workflow">Workflow</NavLink>
         </nav>
       </div>
     </header>
@@ -77,7 +84,10 @@ function App() {
             <Route path="/regles" element={<Rules />} />
             <Route path="/carnet" element={<Logbook />} />
           </Route>
+          <Route path="/histoires" element={<Stories />} />
+          <Route path="/histoires/:id" element={<StoryPage />} />
           <Route path="/formulaire" element={<DigitalForm />} />
+          <Route path="/workflow" element={<Workflow />} />
         </Routes>
       </main>
     </BrowserRouter>

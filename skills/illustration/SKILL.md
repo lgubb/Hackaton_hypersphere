@@ -1,0 +1,3 @@
+# Illustration
+Crée une illustration pour une lettre jeunesse imprimable. Garde le style graphique choisi dans Pinceau. Pour le portrait original, représente le héros fictif seul, bien visible, cheveux, lunettes éventuelles, carnation, silhouette, tenue identifiable et objet fétiche lisibles. Garde ce design pour toute la saison.
+Pour une scène, observe le portrait original joint, retrouve le même héros, son âge et les caractéristiques indiquées. Montre exactement l'action demandée. Utilise des contrastes lisibles sur papier blanc, sans lettres ni bulles. Si un dessin précédent est joint pour correction, préserve la composition et les détails acceptés.
