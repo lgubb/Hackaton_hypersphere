@@ -17,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-Ouvrir l’adresse locale affichée par Vite. La page `/cartes` permet de filtrer par famille, de retourner ou d’agrandir les cartes, puis d’imprimer la sélection. Les pages `/regles` et `/carnet` ont leur propre bouton d’impression. Dans le navigateur, activer les graphiques d’arrière-plan, couper en-têtes et pieds de page et conserver l’échelle de 100 %. Les PDF fournis intègrent déjà ces réglages.
+Ouvrir l’adresse locale affichée par Vite. L’accueil présente le jeu en cinq écrans illustrés. La page `/cartes` permet de filtrer par famille, de retourner ou d’agrandir les cartes, puis d’imprimer la sélection. Les pages `/regles` et `/carnet` ont leur propre bouton d’impression. Dans le navigateur, activer les graphiques d’arrière-plan, couper en-têtes et pieds de page et conserver l’échelle de 100 %. Les PDF fournis intègrent déjà ces réglages.
 
 Pour ajouter un lien et son QR code sur la règle et le carnet, copier `web/.env.example` dans `web/.env`, renseigner `VITE_FORM_URL` puis relancer Vite ou reconstruire le site. Imprimer les deux pages web pour obtenir des PDF avec le nouveau lien. Les dessins SVG, polices et QR codes sont locaux.
 

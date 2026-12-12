@@ -179,9 +179,9 @@ function Hero() {
           Pilou cherche un héros pour rallumer le phare.
           <br className="wide" /> Et si c’était toi ?
         </p>
-        <Link className="sun-button" to="/regles">
+        <Link className="sun-button" to="/">
           <Icon name="book" />
-          Lire la règle du jeu
+          Découvrir le jeu
           <Icon name="arrow" size={16} />
         </Link>
       </div>

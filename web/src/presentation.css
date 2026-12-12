@@ -1,0 +1,126 @@
+.story-tour {
+  margin: clamp(16px, 4vh, 44px) auto;
+  max-width: 1100px;
+  background: #fffaf0;
+  border: 1px solid #d9d4c3;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.tour-scene {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: clamp(380px, 58vh, 610px);
+}
+.tour-copy {
+  padding: clamp(24px, 4vw, 62px);
+  z-index: 1;
+}
+.tour-copy h1 {
+  font-size: clamp(42px, 5.3vw, 78px);
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.tour-copy p {
+  font-size: clamp(17px, 1.65vw, 23px);
+  line-height: 1.45;
+  margin-top: 1em;
+  text-wrap: pretty;
+}
+.tour-copy .tour-audience {
+  margin: 0 0 16px;
+  font-size: 15px;
+  color: #f0d399;
+}
+.tour-cover {
+  background: #173e4a;
+  color: #fff3dc;
+}
+.tour-cover .island-art {
+  width: 62%;
+  height: 100%;
+}
+.tour-inside {
+  background: #f8efd9;
+}
+.tour-art {
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #e2e8d8;
+}
+.tour-card {
+  width: min(235px, 100%);
+  transform: rotate(2deg);
+}
+.tour-shells {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.tour-shells svg {
+  width: clamp(42px, 6vw, 80px);
+  height: auto;
+}
+.tour-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 16px clamp(16px, 3vw, 38px);
+  gap: 18px;
+}
+.tour-position {
+  margin-right: auto;
+  font-size: 14px;
+  color: #50635c;
+}
+.tour-prev {
+  background: none;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 2px;
+}
+@media (max-width: 650px) {
+  .tour-scene {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .tour-copy {
+    padding: 23px;
+  }
+  .tour-cover {
+    min-height: 365px;
+  }
+  .tour-cover .island-art {
+    height: 52%;
+    width: 98%;
+    right: 0;
+  }
+  .tour-copy .tour-audience {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+  .tour-copy h1 {
+    font-size: 39px;
+  }
+  .tour-copy p {
+    font-size: 17px;
+    margin-top: 10px;
+  }
+  .tour-art {
+    padding: 16px;
+    min-height: 180px;
+  }
+  .tour-card {
+    width: 155px;
+  }
+  .tour-controls {
+    gap: 10px;
+  }
+}

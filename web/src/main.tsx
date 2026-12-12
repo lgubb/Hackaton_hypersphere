@@ -6,6 +6,7 @@ import '@fontsource/nunito/latin-800.css'
 import '@fontsource/fraunces/latin-700.css'
 import './style.css'
 import { CardsPage, CompassLogo, Icon } from './Cards'
+import { Presentation } from './Presentation'
 import { Rules } from './Rules'
 import { Logbook } from './Logbook'
 
@@ -27,11 +28,7 @@ function App() {
               <NavLink
                 key={to}
                 to={to}
-                className={({ isActive }) =>
-                  isActive || (to === '/cartes' && location.pathname === '/')
-                    ? 'active'
-                    : ''
-                }
+                className={({ isActive }) => (isActive ? 'active' : '')}
               >
                 <Icon name={icon} size={17} />
                 {label}
@@ -42,7 +39,7 @@ function App() {
       </header>
       <main className="wrap">
         <Routes>
-          <Route path="/" element={<CardsPage />} />
+          <Route path="/" element={<Presentation />} />
           <Route path="/cartes" element={<CardsPage />} />
           <Route path="/regles" element={<Rules />} />
           <Route path="/carnet" element={<Logbook />} />
