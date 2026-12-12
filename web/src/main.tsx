@@ -6,6 +6,7 @@ import '@fontsource/nunito/latin-800.css'
 import '@fontsource/fraunces/latin-700.css'
 import './style.css'
 import { CardsPage, CompassLogo, Icon } from './Cards'
+import { Rules } from './Rules'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
           <nav aria-label="Navigation principale">
             {[
               ['/cartes', 'stack', 'Les cartes'],
+              ['/regles', 'book', 'Règle du jeu'],
             ].map(([to, icon, label]) => (
               <NavLink
                 key={to}
@@ -40,6 +42,7 @@ function App() {
         <Routes>
           <Route path="/" element={<CardsPage />} />
           <Route path="/cartes" element={<CardsPage />} />
+          <Route path="/regles" element={<Rules />} />
         </Routes>
       </main>
     </BrowserRouter>
