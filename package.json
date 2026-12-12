@@ -1,0 +1,11 @@
+{
+  "name": "cap-sur-l-ile",
+  "private": true,
+  "workspaces": ["web"],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "test": "npm test -w web",
+    "gen:form": "node scripts/formulaire.mjs"
+  }
+}

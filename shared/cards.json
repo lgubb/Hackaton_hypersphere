@@ -1,0 +1,1742 @@
+{
+  "families": [
+    {
+      "id": "hero",
+      "label": "Héros",
+      "color": "#2F6F9F",
+      "icon": "compass"
+    },
+    {
+      "id": "crew",
+      "label": "Équipage",
+      "color": "#E07A5F",
+      "icon": "crew"
+    },
+    {
+      "id": "treasure",
+      "label": "Trésors",
+      "color": "#E9A23B",
+      "icon": "chest"
+    },
+    {
+      "id": "read",
+      "label": "Panneaux",
+      "color": "#4A7C59",
+      "icon": "sign"
+    },
+    {
+      "id": "world",
+      "label": "Mondes",
+      "color": "#5B4B8A",
+      "icon": "lantern"
+    },
+    {
+      "id": "art",
+      "label": "Pinceaux",
+      "color": "#C8507A",
+      "icon": "brush"
+    },
+    {
+      "id": "scene",
+      "label": "Situations",
+      "color": "#2A9D8F",
+      "icon": "wave"
+    },
+    {
+      "id": "trait",
+      "label": "Traits",
+      "color": "#F4C542",
+      "icon": "star"
+    },
+    {
+      "id": "joker",
+      "label": "Jokers",
+      "color": "#977855",
+      "icon": "shell"
+    },
+    {
+      "id": "weather",
+      "label": "Météo",
+      "color": "#8FA3B5",
+      "icon": "weather"
+    },
+    {
+      "id": "course",
+      "label": "Boussole",
+      "color": "#264653",
+      "icon": "rose"
+    }
+  ],
+  "cards": [
+    {
+      "code": "N",
+      "family": "hero",
+      "title": "Mon nom de héros",
+      "art": "pencil",
+      "field": "heros.nom_heros",
+      "note": "Écris ou dessine ton nom."
+    },
+    {
+      "code": "H1",
+      "family": "hero",
+      "title": "Cheveux courts",
+      "art": "head",
+      "field": "heros.apparence.cheveux",
+      "label": "courts",
+      "value": "courts"
+    },
+    {
+      "code": "H2",
+      "family": "hero",
+      "title": "Cheveux longs",
+      "art": "head",
+      "field": "heros.apparence.cheveux",
+      "label": "longs",
+      "value": "longs"
+    },
+    {
+      "code": "H3",
+      "family": "hero",
+      "title": "Cheveux bouclés",
+      "art": "head",
+      "field": "heros.apparence.cheveux",
+      "label": "bouclés",
+      "value": "boucles"
+    },
+    {
+      "code": "H4",
+      "family": "hero",
+      "title": "Des tresses",
+      "art": "head",
+      "field": "heros.apparence.cheveux",
+      "label": "tresses",
+      "value": "tresses"
+    },
+    {
+      "code": "H5",
+      "family": "hero",
+      "title": "Cheveux très courts",
+      "art": "head",
+      "field": "heros.apparence.cheveux",
+      "label": "très courts",
+      "value": "tres_courts"
+    },
+    {
+      "code": "HC",
+      "family": "hero",
+      "title": "Couleur des cheveux",
+      "art": "palette",
+      "field": "heros.apparence.couleur_cheveux",
+      "options": [
+        {
+          "code": "HC1",
+          "label": "noir",
+          "color": "#332f32"
+        },
+        {
+          "code": "HC2",
+          "label": "brun",
+          "color": "#543627"
+        },
+        {
+          "code": "HC3",
+          "label": "châtain",
+          "color": "#865337"
+        },
+        {
+          "code": "HC4",
+          "label": "blond",
+          "color": "#e7ba6a"
+        },
+        {
+          "code": "HC5",
+          "label": "roux",
+          "color": "#bb6542"
+        },
+        {
+          "code": "HC6",
+          "label": "fantaisie bleu",
+          "color": "#669ac8"
+        }
+      ]
+    },
+    {
+      "code": "HP",
+      "family": "hero",
+      "title": "Couleur de peau",
+      "art": "palette",
+      "field": "heros.apparence.peau",
+      "options": [
+        {
+          "code": "HP1",
+          "label": "très clair",
+          "color": "#f5d9c5"
+        },
+        {
+          "code": "HP2",
+          "label": "clair",
+          "color": "#f1c6a5"
+        },
+        {
+          "code": "HP3",
+          "label": "doré",
+          "color": "#daa477"
+        },
+        {
+          "code": "HP4",
+          "label": "brun clair",
+          "color": "#ba825c"
+        },
+        {
+          "code": "HP5",
+          "label": "brun",
+          "color": "#855638"
+        },
+        {
+          "code": "HP6",
+          "label": "très foncé",
+          "color": "#543525"
+        }
+      ]
+    },
+    {
+      "code": "L0",
+      "family": "hero",
+      "title": "Sans lunettes",
+      "art": "head",
+      "field": "heros.apparence.lunettes",
+      "value": false
+    },
+    {
+      "code": "L1",
+      "family": "hero",
+      "title": "Avec lunettes",
+      "art": "head",
+      "field": "heros.apparence.lunettes",
+      "value": true
+    },
+    {
+      "code": "O1",
+      "family": "hero",
+      "title": "Casquette",
+      "art": "cap",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "casquette"
+    },
+    {
+      "code": "O2",
+      "family": "hero",
+      "title": "Cape",
+      "art": "cape",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "cape"
+    },
+    {
+      "code": "O3",
+      "family": "hero",
+      "title": "Sac à dos",
+      "art": "bag",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "sac à dos"
+    },
+    {
+      "code": "O4",
+      "family": "hero",
+      "title": "Écharpe",
+      "art": "scarf",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "écharpe"
+    },
+    {
+      "code": "O5",
+      "family": "hero",
+      "title": "Bottes de pluie",
+      "art": "boots",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "bottes de pluie"
+    },
+    {
+      "code": "O6",
+      "family": "hero",
+      "title": "Longue-vue",
+      "art": "scope",
+      "field": "heros.apparence.objet_fetiche",
+      "label": "longue-vue"
+    },
+    {
+      "code": "E1",
+      "family": "crew",
+      "title": "Qui embarque avec moi ?",
+      "art": "crew",
+      "field": "heros.proches",
+      "note": "Dessine ton compagnon."
+    },
+    {
+      "code": "E2",
+      "family": "crew",
+      "title": "Qui embarque avec moi ?",
+      "art": "crew",
+      "field": "heros.proches",
+      "note": "Dessine ton compagnon."
+    },
+    {
+      "code": "E3",
+      "family": "crew",
+      "title": "Qui embarque avec moi ?",
+      "art": "crew",
+      "field": "heros.proches",
+      "note": "Dessine ton compagnon."
+    },
+    {
+      "code": "E4",
+      "family": "crew",
+      "title": "Qui embarque avec moi ?",
+      "art": "crew",
+      "field": "heros.proches",
+      "note": "Dessine ton compagnon."
+    },
+    {
+      "code": "I1",
+      "family": "treasure",
+      "title": "Construire et bricoler",
+      "art": "hut",
+      "field": "heros.centres_interet",
+      "label": "construire et bricoler",
+      "value": "construire_bricoler"
+    },
+    {
+      "code": "I2",
+      "family": "treasure",
+      "title": "Animaux et nature",
+      "art": "fox",
+      "field": "heros.centres_interet",
+      "label": "animaux et nature",
+      "value": "animaux_nature"
+    },
+    {
+      "code": "I3",
+      "family": "treasure",
+      "title": "Dessiner et peindre",
+      "art": "brush",
+      "field": "heros.centres_interet",
+      "label": "dessiner et peindre",
+      "value": "dessiner_peindre"
+    },
+    {
+      "code": "I4",
+      "family": "treasure",
+      "title": "Musique et chanter",
+      "art": "music",
+      "field": "heros.centres_interet",
+      "label": "musique et chanter",
+      "value": "musique_chanter"
+    },
+    {
+      "code": "I5",
+      "family": "treasure",
+      "title": "Histoires et imaginaire",
+      "art": "book",
+      "field": "heros.centres_interet",
+      "label": "histoires et imaginaire",
+      "value": "histoires_imaginaire"
+    },
+    {
+      "code": "I6",
+      "family": "treasure",
+      "title": "Courir, sauter, sport",
+      "art": "ball",
+      "field": "heros.centres_interet",
+      "label": "courir, sauter, sport",
+      "value": "sport"
+    },
+    {
+      "code": "I7",
+      "family": "treasure",
+      "title": "Étoiles, sciences et expériences",
+      "art": "planet",
+      "field": "heros.centres_interet",
+      "label": "étoiles, sciences et expériences",
+      "value": "sciences"
+    },
+    {
+      "code": "I8",
+      "family": "treasure",
+      "title": "Cuisiner et goûter",
+      "art": "cake",
+      "field": "heros.centres_interet",
+      "label": "cuisiner et goûter",
+      "value": "cuisine"
+    },
+    {
+      "code": "P0",
+      "family": "read",
+      "title": "Quelqu'un me lit l'histoire",
+      "art": "reading",
+      "field": "heros.niveau_lecture",
+      "value": "ecoute"
+    },
+    {
+      "code": "P1",
+      "family": "read",
+      "title": "Phare",
+      "art": "lighthouse",
+      "field": "heros.niveau_lecture",
+      "value": "debutant"
+    },
+    {
+      "code": "P2",
+      "family": "read",
+      "title": "Le phare est en haut de la colline.",
+      "art": "hill",
+      "field": "heros.niveau_lecture",
+      "value": "intermediaire"
+    },
+    {
+      "code": "P3",
+      "family": "read",
+      "title": "Par grand vent, le pont se balance : tiens bien la rampe !",
+      "art": "bridge",
+      "field": "heros.niveau_lecture",
+      "value": "autonome"
+    },
+    {
+      "code": "M1",
+      "family": "world",
+      "title": "Forêt enchantée",
+      "art": "forest",
+      "field": "univers",
+      "label": "forêt enchantée"
+    },
+    {
+      "code": "M2",
+      "family": "world",
+      "title": "Espace et planètes",
+      "art": "space",
+      "field": "univers",
+      "label": "espace et planètes"
+    },
+    {
+      "code": "M3",
+      "family": "world",
+      "title": "Océan profond",
+      "art": "ocean",
+      "field": "univers",
+      "label": "océan profond"
+    },
+    {
+      "code": "M4",
+      "family": "world",
+      "title": "Château des dragons",
+      "art": "castle",
+      "field": "univers",
+      "label": "château des dragons"
+    },
+    {
+      "code": "M5",
+      "family": "world",
+      "title": "Ville des robots",
+      "art": "robot",
+      "field": "univers",
+      "label": "ville des robots"
+    },
+    {
+      "code": "M6",
+      "family": "world",
+      "title": "Île aux dinosaures",
+      "art": "dino",
+      "field": "univers",
+      "label": "île aux dinosaures"
+    },
+    {
+      "code": "B1",
+      "family": "art",
+      "title": "Aquarelle",
+      "art": "boat",
+      "field": "style_graphique",
+      "label": "aquarelle"
+    },
+    {
+      "code": "B2",
+      "family": "art",
+      "title": "Crayons de couleur",
+      "art": "boat",
+      "field": "style_graphique",
+      "label": "crayons de couleur"
+    },
+    {
+      "code": "B3",
+      "family": "art",
+      "title": "Bande dessinée",
+      "art": "boat",
+      "field": "style_graphique",
+      "label": "bande dessinée"
+    },
+    {
+      "code": "B4",
+      "family": "art",
+      "title": "Papier découpé",
+      "art": "boat",
+      "field": "style_graphique",
+      "label": "papier découpé"
+    },
+    {
+      "code": "S01",
+      "family": "scene",
+      "title": "Une journée libre sur l'île",
+      "art": "beach",
+      "field": "heros.tendances.energie",
+      "options": [
+        {
+          "code": "S01-A",
+          "label": "Je cours sur la plage",
+          "icon": "ball"
+        },
+        {
+          "code": "S01-B",
+          "label": "Je construis une cabane",
+          "icon": "hut"
+        },
+        {
+          "code": "S01-C",
+          "label": "Je lis sous un arbre",
+          "icon": "book"
+        }
+      ]
+    },
+    {
+      "code": "S02",
+      "family": "scene",
+      "title": "Une fête dans un village inconnu",
+      "art": "party",
+      "field": "heros.tendances.approche",
+      "options": [
+        {
+          "code": "S02-A",
+          "label": "J'entre danser tout de suite",
+          "icon": "music"
+        },
+        {
+          "code": "S02-B",
+          "label": "Je regarde d'abord depuis la colline",
+          "icon": "hill"
+        },
+        {
+          "code": "S02-C",
+          "label": "J'y vais si Pilou vient avec moi",
+          "icon": "otter"
+        }
+      ]
+    },
+    {
+      "code": "S03",
+      "family": "scene",
+      "title": "Une grotte avec une porte secrète",
+      "art": "cave",
+      "field": "heros.tendances.curiosite",
+      "options": [
+        {
+          "code": "S03-A",
+          "label": "Je l'ouvre",
+          "icon": "door"
+        },
+        {
+          "code": "S03-B",
+          "label": "Je cherche des indices autour",
+          "icon": "lens"
+        },
+        {
+          "code": "S03-C",
+          "label": "Je dessine la carte de la grotte",
+          "icon": "map"
+        }
+      ]
+    },
+    {
+      "code": "S04",
+      "family": "scene",
+      "title": "Pilou a perdu son chapeau",
+      "art": "cap",
+      "field": "heros.tendances.creativite",
+      "options": [
+        {
+          "code": "S04-A",
+          "label": "On en invente un complètement fou",
+          "icon": "star"
+        },
+        {
+          "code": "S04-B",
+          "label": "On le cherche partout",
+          "icon": "lens"
+        },
+        {
+          "code": "S04-C",
+          "label": "On en fabrique un pareil",
+          "icon": "cap"
+        }
+      ]
+    },
+    {
+      "code": "S05",
+      "family": "scene",
+      "title": "Un puzzle géant ferme le coffre",
+      "art": "puzzle",
+      "field": "heros.tendances.perseverance",
+      "options": [
+        {
+          "code": "S05-A",
+          "label": "Je le finis même si c'est long",
+          "icon": "puzzle"
+        },
+        {
+          "code": "S05-B",
+          "label": "Je fais des pauses",
+          "icon": "clock"
+        },
+        {
+          "code": "S05-C",
+          "label": "On le fait à deux",
+          "icon": "crew"
+        }
+      ]
+    },
+    {
+      "code": "S06",
+      "family": "scene",
+      "title": "Ton sac pour le voyage",
+      "art": "bag",
+      "field": "heros.tendances.organisation",
+      "options": [
+        {
+          "code": "S06-A",
+          "label": "Tout bien rangé",
+          "icon": "bag"
+        },
+        {
+          "code": "S06-B",
+          "label": "En vrac, mais je retrouve tout",
+          "icon": "wave"
+        },
+        {
+          "code": "S06-C",
+          "label": "Pilou m'aide à le faire",
+          "icon": "otter"
+        }
+      ]
+    },
+    {
+      "code": "S07",
+      "family": "scene",
+      "title": "Un petit crabe est coincé sous un rocher",
+      "art": "crab",
+      "field": "heros.tendances.entraide",
+      "options": [
+        {
+          "code": "S07-A",
+          "label": "Je l'aide tout de suite",
+          "icon": "hand"
+        },
+        {
+          "code": "S07-B",
+          "label": "Je vais chercher de l'aide",
+          "icon": "crew"
+        },
+        {
+          "code": "S07-C",
+          "label": "Je le rassure d'abord",
+          "icon": "heart"
+        }
+      ]
+    },
+    {
+      "code": "S08",
+      "family": "scene",
+      "title": "Qui sera capitaine du bateau ?",
+      "art": "boat",
+      "field": "heros.tendances.leadership",
+      "options": [
+        {
+          "code": "S08-A",
+          "label": "Moi !",
+          "icon": "cap"
+        },
+        {
+          "code": "S08-B",
+          "label": "Je serai un super second",
+          "icon": "boat"
+        },
+        {
+          "code": "S08-C",
+          "label": "On tire au sort",
+          "icon": "dice"
+        }
+      ]
+    },
+    {
+      "code": "S09",
+      "family": "scene",
+      "title": "Ton château de sable s'écroule",
+      "art": "sand",
+      "field": "heros.tendances.face_difficulte",
+      "options": [
+        {
+          "code": "S09-A",
+          "label": "Je recommence",
+          "icon": "sand"
+        },
+        {
+          "code": "S09-B",
+          "label": "Je fais une pause",
+          "icon": "clock"
+        },
+        {
+          "code": "S09-C",
+          "label": "Je suis fâché un moment, puis ça passe",
+          "icon": "heart"
+        }
+      ]
+    },
+    {
+      "code": "S10",
+      "family": "scene",
+      "title": "Un orage éclate sur l'île",
+      "art": "storm",
+      "field": "heros.tendances.face_inconnu",
+      "options": [
+        {
+          "code": "S10-A",
+          "label": "J'aime regarder les éclairs",
+          "icon": "bolt"
+        },
+        {
+          "code": "S10-B",
+          "label": "Sous la couverture avec quelqu'un",
+          "icon": "hut"
+        },
+        {
+          "code": "S10-C",
+          "label": "Je compte entre l'éclair et le tonnerre",
+          "icon": "numbers"
+        }
+      ]
+    },
+    {
+      "code": "S11",
+      "family": "scene",
+      "title": "Le gâteau de la fête est sur la table",
+      "art": "cake",
+      "field": "heros.tendances.patience",
+      "options": [
+        {
+          "code": "S11-A",
+          "label": "J'en goûte un petit bout",
+          "icon": "cake"
+        },
+        {
+          "code": "S11-B",
+          "label": "J'attends la fête",
+          "icon": "clock"
+        },
+        {
+          "code": "S11-C",
+          "label": "Je demande si je peux",
+          "icon": "speech"
+        }
+      ]
+    },
+    {
+      "code": "S12",
+      "family": "scene",
+      "title": "Toboggan géant ou balade en barque ?",
+      "art": "slide",
+      "field": "heros.tendances.plaisir",
+      "options": [
+        {
+          "code": "S12-A",
+          "label": "Le toboggan",
+          "icon": "slide"
+        },
+        {
+          "code": "S12-B",
+          "label": "La barque",
+          "icon": "boat"
+        },
+        {
+          "code": "S12-C",
+          "label": "Les deux !",
+          "icon": "star"
+        }
+      ]
+    },
+    {
+      "code": "C1",
+      "family": "trait",
+      "title": "Curieux",
+      "art": "lens",
+      "field": "heros.caractere",
+      "label": "curieux",
+      "note": "J’aime découvrir ce qui m’entoure.",
+      "agreement": {
+        "il": "curieux",
+        "elle": "curieuse",
+        "iel": "curieux·se"
+      }
+    },
+    {
+      "code": "C2",
+      "family": "trait",
+      "title": "Courageux",
+      "art": "mountain",
+      "field": "heros.caractere",
+      "label": "courageux",
+      "note": "J’ose essayer quelque chose de nouveau.",
+      "agreement": {
+        "il": "courageux",
+        "elle": "courageuse",
+        "iel": "courageux·se"
+      }
+    },
+    {
+      "code": "C3",
+      "family": "trait",
+      "title": "Patient",
+      "art": "clock",
+      "field": "heros.caractere",
+      "label": "patient",
+      "note": "Je sais prendre mon temps.",
+      "agreement": {
+        "il": "patient",
+        "elle": "patiente",
+        "iel": "patient·e"
+      }
+    },
+    {
+      "code": "C4",
+      "family": "trait",
+      "title": "Drôle",
+      "art": "party",
+      "field": "heros.caractere",
+      "label": "drôle",
+      "note": "J’aime faire rire mon équipage.",
+      "agreement": {
+        "il": "drôle",
+        "elle": "drôle",
+        "iel": "drôle"
+      }
+    },
+    {
+      "code": "C5",
+      "family": "trait",
+      "title": "Gentil",
+      "art": "heart",
+      "field": "heros.caractere",
+      "label": "gentil",
+      "note": "Je prends soin des autres.",
+      "agreement": {
+        "il": "gentil",
+        "elle": "gentille",
+        "iel": "gentil·le"
+      }
+    },
+    {
+      "code": "C6",
+      "family": "trait",
+      "title": "Inventif",
+      "art": "bulb",
+      "field": "heros.caractere",
+      "label": "inventif",
+      "note": "J’imagine de nouvelles façons de faire.",
+      "agreement": {
+        "il": "inventif",
+        "elle": "inventive",
+        "iel": "inventif·ve"
+      }
+    },
+    {
+      "code": "C7",
+      "family": "trait",
+      "title": "Observateur",
+      "art": "scope",
+      "field": "heros.caractere",
+      "label": "observateur",
+      "note": "Je remarque les petits détails.",
+      "agreement": {
+        "il": "observateur",
+        "elle": "observatrice",
+        "iel": "observateur·rice"
+      }
+    },
+    {
+      "code": "C8",
+      "family": "trait",
+      "title": "Rêveur",
+      "art": "moon",
+      "field": "heros.caractere",
+      "label": "rêveur",
+      "note": "Dans ma tête, je pars à l’aventure.",
+      "agreement": {
+        "il": "rêveur",
+        "elle": "rêveuse",
+        "iel": "rêveur·se"
+      }
+    },
+    {
+      "code": "C9",
+      "family": "trait",
+      "title": "Persévérant",
+      "art": "flag",
+      "field": "heros.caractere",
+      "label": "persévérant",
+      "note": "J’essaie encore, à mon rythme.",
+      "agreement": {
+        "il": "persévérant",
+        "elle": "persévérante",
+        "iel": "persévérant·e"
+      }
+    },
+    {
+      "code": "C10",
+      "family": "trait",
+      "title": "Organisé",
+      "art": "bag",
+      "field": "heros.caractere",
+      "label": "organisé",
+      "note": "J’aime préparer mes affaires.",
+      "agreement": {
+        "il": "organisé",
+        "elle": "organisée",
+        "iel": "organisé·e"
+      }
+    },
+    {
+      "code": "J-X",
+      "family": "joker",
+      "title": "J'ai une autre idée !",
+      "art": "bulb",
+      "field": "idee_libre",
+      "note": "Raconte ou dessine ton idée."
+    },
+    {
+      "code": "J-0",
+      "family": "joker",
+      "title": "Je passe",
+      "art": "shell",
+      "field": "passe",
+      "note": "On continue la traversée."
+    },
+    {
+      "code": "W1",
+      "family": "weather",
+      "title": "Soleil",
+      "art": "sun",
+      "field": "avis",
+      "note": "J'ai adoré",
+      "label": "J'ai adoré"
+    },
+    {
+      "code": "W2",
+      "family": "weather",
+      "title": "Nuage",
+      "art": "cloud",
+      "field": "avis",
+      "note": "C'était bien",
+      "label": "C'était bien"
+    },
+    {
+      "code": "W3",
+      "family": "weather",
+      "title": "Pluie",
+      "art": "rain",
+      "field": "avis",
+      "note": "Je n'ai pas aimé",
+      "label": "Je n'ai pas aimé"
+    },
+    {
+      "code": "K0",
+      "family": "course",
+      "title": "Mon idée à moi",
+      "art": "pencil",
+      "field": "choix_enfant",
+      "label": "une idée à moi",
+      "note": "Dessine ou écris la suite."
+    },
+    {
+      "code": "K1",
+      "family": "course",
+      "title": "Choix A",
+      "art": "pencil",
+      "field": "choix_enfant",
+      "label": "choix a",
+      "note": "Dessine ou écris la suite."
+    },
+    {
+      "code": "K2",
+      "family": "course",
+      "title": "Choix B",
+      "art": "pencil",
+      "field": "choix_enfant",
+      "label": "choix b",
+      "note": "Dessine ou écris la suite."
+    },
+    {
+      "code": "K3",
+      "family": "course",
+      "title": "Choix C",
+      "art": "pencil",
+      "field": "choix_enfant",
+      "label": "choix c",
+      "note": "Dessine ou écris la suite."
+    }
+  ],
+  "relations": [
+    {
+      "code": "R1",
+      "label": "mère"
+    },
+    {
+      "code": "R2",
+      "label": "père"
+    },
+    {
+      "code": "R3",
+      "label": "sœur"
+    },
+    {
+      "code": "R4",
+      "label": "frère"
+    },
+    {
+      "code": "R5",
+      "label": "grand-parent"
+    },
+    {
+      "code": "R6",
+      "label": "ami·e"
+    },
+    {
+      "code": "R7",
+      "label": "animal"
+    },
+    {
+      "code": "R8",
+      "label": "compagnon imaginaire"
+    },
+    {
+      "code": "R9",
+      "label": "autre"
+    }
+  ],
+  "forms": {
+    "onboarding": [
+      {
+        "title": "Accord",
+        "questions": [
+          {
+            "label": "Email du parent",
+            "type": "Email",
+            "required": true
+          },
+          {
+            "label": "Accord parental",
+            "type": "Case à cocher",
+            "required": true,
+            "text": "J'accepte que le prénom et la description de mon enfant soient utilisés pour créer ses histoires. Je suis son parent ou responsable légal."
+          }
+        ]
+      },
+      {
+        "title": "Le héros",
+        "questions": [
+          {
+            "label": "Prénom de l'enfant",
+            "type": "Texte court",
+            "required": false
+          },
+          {
+            "label": "Nom de héros",
+            "type": "Texte court",
+            "required": true
+          },
+          {
+            "label": "Accord",
+            "type": "Choix unique",
+            "required": true,
+            "options": [
+              {
+                "code": "A1",
+                "label": "il"
+              },
+              {
+                "code": "A2",
+                "label": "elle"
+              },
+              {
+                "code": "A3",
+                "label": "iel"
+              }
+            ]
+          },
+          {
+            "label": "Âge",
+            "type": "Nombre",
+            "required": true,
+            "min": 5,
+            "max": 12
+          }
+        ]
+      },
+      {
+        "title": "Apparence",
+        "questions": [
+          {
+            "label": "Cheveux",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "H1",
+              "H2",
+              "H3",
+              "H4",
+              "H5"
+            ]
+          },
+          {
+            "label": "Couleur des cheveux",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "HC1",
+              "HC2",
+              "HC3",
+              "HC4",
+              "HC5",
+              "HC6"
+            ]
+          },
+          {
+            "label": "Couleur de peau",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "HP1",
+              "HP2",
+              "HP3",
+              "HP4",
+              "HP5",
+              "HP6"
+            ]
+          },
+          {
+            "label": "Lunettes",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "L0",
+              "L1"
+            ]
+          },
+          {
+            "label": "Objet fétiche",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "O1",
+              "O2",
+              "O3",
+              "O4",
+              "O5",
+              "O6"
+            ],
+            "options": [
+              {
+                "code": "O-X",
+                "label": "autre idée"
+              }
+            ]
+          },
+          {
+            "label": "Objet fétiche — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "O-X"
+          }
+        ]
+      },
+      {
+        "title": "Équipage",
+        "questions": [
+          {
+            "label": "Proche 1 — prénom",
+            "type": "Texte court",
+            "required": false
+          },
+          {
+            "label": "Proche 1 — lien",
+            "type": "Liste déroulante",
+            "required": false,
+            "refs": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9"
+            ]
+          },
+          {
+            "label": "Proche 2 — prénom",
+            "type": "Texte court",
+            "required": false
+          },
+          {
+            "label": "Proche 2 — lien",
+            "type": "Liste déroulante",
+            "required": false,
+            "refs": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9"
+            ]
+          },
+          {
+            "label": "Proche 3 — prénom",
+            "type": "Texte court",
+            "required": false
+          },
+          {
+            "label": "Proche 3 — lien",
+            "type": "Liste déroulante",
+            "required": false,
+            "refs": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9"
+            ]
+          },
+          {
+            "label": "Proche 4 — prénom",
+            "type": "Texte court",
+            "required": false
+          },
+          {
+            "label": "Proche 4 — lien",
+            "type": "Liste déroulante",
+            "required": false,
+            "refs": [
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5",
+              "R6",
+              "R7",
+              "R8",
+              "R9"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Goûts",
+        "questions": [
+          {
+            "label": "Trésors",
+            "type": "Cases à cocher",
+            "required": false,
+            "refs": [
+              "I1",
+              "I2",
+              "I3",
+              "I4",
+              "I5",
+              "I6",
+              "I7",
+              "I8"
+            ],
+            "options": [
+              {
+                "code": "I-X",
+                "label": "autre idée"
+              }
+            ],
+            "max": 2
+          },
+          {
+            "label": "Trésors — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "I-X"
+          },
+          {
+            "label": "Lecture",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          {
+            "label": "Monde",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "M1",
+              "M2",
+              "M3",
+              "M4",
+              "M5",
+              "M6"
+            ],
+            "options": [
+              {
+                "code": "M-X",
+                "label": "autre idée"
+              }
+            ]
+          },
+          {
+            "label": "Monde — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "M-X"
+          },
+          {
+            "label": "Pinceau",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Traversée",
+        "questions": [
+          {
+            "label": "S01 — Une journée libre sur l'île",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S01-A",
+              "S01-B",
+              "S01-C"
+            ],
+            "options": [
+              {
+                "code": "S01-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S01-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S01 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S01-X"
+          },
+          {
+            "label": "S02 — Une fête dans un village inconnu",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S02-A",
+              "S02-B",
+              "S02-C"
+            ],
+            "options": [
+              {
+                "code": "S02-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S02-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S02 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S02-X"
+          },
+          {
+            "label": "S03 — Une grotte avec une porte secrète",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S03-A",
+              "S03-B",
+              "S03-C"
+            ],
+            "options": [
+              {
+                "code": "S03-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S03-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S03 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S03-X"
+          },
+          {
+            "label": "S04 — Pilou a perdu son chapeau",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S04-A",
+              "S04-B",
+              "S04-C"
+            ],
+            "options": [
+              {
+                "code": "S04-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S04-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S04 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S04-X"
+          },
+          {
+            "label": "S05 — Un puzzle géant ferme le coffre",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S05-A",
+              "S05-B",
+              "S05-C"
+            ],
+            "options": [
+              {
+                "code": "S05-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S05-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S05 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S05-X"
+          },
+          {
+            "label": "S06 — Ton sac pour le voyage",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S06-A",
+              "S06-B",
+              "S06-C"
+            ],
+            "options": [
+              {
+                "code": "S06-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S06-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S06 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S06-X"
+          },
+          {
+            "label": "S07 — Un petit crabe est coincé sous un rocher",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S07-A",
+              "S07-B",
+              "S07-C"
+            ],
+            "options": [
+              {
+                "code": "S07-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S07-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S07 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S07-X"
+          },
+          {
+            "label": "S08 — Qui sera capitaine du bateau ?",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S08-A",
+              "S08-B",
+              "S08-C"
+            ],
+            "options": [
+              {
+                "code": "S08-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S08-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S08 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S08-X"
+          },
+          {
+            "label": "S09 — Ton château de sable s'écroule",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S09-A",
+              "S09-B",
+              "S09-C"
+            ],
+            "options": [
+              {
+                "code": "S09-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S09-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S09 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S09-X"
+          },
+          {
+            "label": "S10 — Un orage éclate sur l'île",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S10-A",
+              "S10-B",
+              "S10-C"
+            ],
+            "options": [
+              {
+                "code": "S10-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S10-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S10 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S10-X"
+          },
+          {
+            "label": "S11 — Le gâteau de la fête est sur la table",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S11-A",
+              "S11-B",
+              "S11-C"
+            ],
+            "options": [
+              {
+                "code": "S11-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S11-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S11 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S11-X"
+          },
+          {
+            "label": "S12 — Toboggan géant ou balade en barque ?",
+            "type": "Choix unique",
+            "required": false,
+            "refs": [
+              "S12-A",
+              "S12-B",
+              "S12-C"
+            ],
+            "options": [
+              {
+                "code": "S12-X",
+                "label": "autre idée"
+              },
+              {
+                "code": "S12-0",
+                "label": "passé"
+              }
+            ]
+          },
+          {
+            "label": "S12 — autre idée",
+            "type": "Texte court",
+            "required": false,
+            "when": "S12-X"
+          },
+          {
+            "label": "Paris gagnés",
+            "type": "Nombre",
+            "required": false,
+            "min": 0,
+            "max": 12
+          }
+        ]
+      },
+      {
+        "title": "Portrait",
+        "questions": [
+          {
+            "label": "Traits",
+            "type": "Cases à cocher",
+            "required": false,
+            "refs": [
+              "C1",
+              "C2",
+              "C3",
+              "C4",
+              "C5",
+              "C6",
+              "C7",
+              "C8",
+              "C9",
+              "C10"
+            ],
+            "max": 3
+          }
+        ]
+      },
+      {
+        "title": "Vérification",
+        "questions": [
+          {
+            "label": "Tout est correct",
+            "type": "Case à cocher",
+            "required": true,
+            "text": "Tout est correct, on peut créer la première lettre."
+          }
+        ]
+      }
+    ],
+    "afterLetter": [
+      {
+        "title": "Après la lettre",
+        "questions": [
+          {
+            "label": "enfant_id",
+            "type": "Champ caché",
+            "required": false
+          },
+          {
+            "label": "chapitre",
+            "type": "Champ caché",
+            "required": false
+          },
+          {
+            "label": "Météo",
+            "type": "Choix unique",
+            "required": true,
+            "refs": [
+              "W1",
+              "W2",
+              "W3"
+            ]
+          },
+          {
+            "label": "Moment préféré",
+            "type": "Texte long",
+            "required": false
+          },
+          {
+            "label": "Choix pour la suite",
+            "type": "Choix unique",
+            "required": true,
+            "refs": [
+              "K1",
+              "K2",
+              "K3",
+              "K0"
+            ]
+          },
+          {
+            "label": "Idée de l'enfant",
+            "type": "Texte court",
+            "required": false,
+            "when": "K0"
+          }
+        ]
+      }
+    ]
+  }
+}
